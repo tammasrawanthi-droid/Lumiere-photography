@@ -1,0 +1,666 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lumière Photography Studio | ABab Nagar</title>
+
+    <meta name="description" content="Lumière Photography Studio captures weddings, portraits, events and products in ABab Nagar.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <button class="menu-button" id="menuButton"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="studio-name">
+            <h2>Lumière Photography Studio</h2>
+            <p>Capturing moments. Creating memories.</p>
+        </div>
+
+    </header>
+
+
+    <!-- SIDEBAR -->
+    <nav class="sidebar" id="sidebar" aria-hidden="true">
+
+        <button class="close-button" id="closeButton"
+            aria-label="Close navigation menu">
+            &times;
+        </button>
+
+        <a href="#home">Home</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+    <div class="overlay" id="overlay"></div>
+
+
+    <!-- HOME SECTION -->
+    <main>
+
+        <section class="home" id="home">
+
+            <div class="hero">
+
+                <div class="hero-content">
+
+                    <p class="hero-small-text">
+                        LUMIÈRE PHOTOGRAPHY STUDIO
+                    </p>
+
+                    <h1>
+                        Every photograph tells a story.
+                        Let us capture yours.
+                    </h1>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="introduction">
+
+            <p class="section-label">WELCOME TO LUMIÈRE</p>
+
+            <h2>Preserving moments, creating memories.</h2>
+
+            <p class="intro-description">
+                We capture weddings, portraits, celebrations and
+                products through thoughtful and creative photography.
+                Our goal is to preserve natural expressions,
+                meaningful moments and stories worth remembering.
+            </p>
+
+        </section>
+
+<!-- PORTFOLIO SECTION -->
+
+<section class="portfolio" id="portfolio">
+
+    <div class="portfolio-heading">
+        <p class="section-label">A COLLECTION OF MOMENTS</p>
+        <h2>Our Portfolio</h2>
+        <p>Every frame has a story. Explore some of the moments we've captured.</p>
+    </div>
+
+    <!-- CATEGORY CARDS -->
+
+    <div class="category-container">
+
+        <button class="category-card" data-category="weddings">
+            <img src="images/wedding-cover.jpg" alt="Wedding photography">
+            <span>Weddings</span>
+        </button>
+
+        <button class="category-card" data-category="portraits">
+            <img src="images/portrait-cover.jpg" alt="Portrait photography">
+            <span>Portraits</span>
+        </button>
+
+        <button class="category-card" data-category="events">
+            <img src="images/event-cover.jpg" alt="Event photography">
+            <span>Events</span>
+        </button>
+
+        <button class="category-card" data-category="products">
+            <img src="images/product-cover.jpg" alt="Product photography">
+            <span>Product Photography</span>
+        </button>
+
+    </div>
+
+
+    <!-- WEDDINGS GALLERY -->
+
+    <div class="gallery" id="weddings">
+        <h3>Wedding Photography</h3>
+
+        <div class="gallery-grid">
+            <img src="images/wedding-1.jpg" alt="Wedding photograph">
+            <img src="images/wedding-2.jpg" alt="Wedding photograph">
+        </div>
+    </div>
+
+
+    <!-- PORTRAITS GALLERY -->
+
+    <div class="gallery" id="portraits">
+        <h3>Portrait Photography</h3>
+
+        <div class="gallery-grid">
+            <img src="images/portrait-1.jpg" alt="Portrait photograph">
+            <img src="images/portrait-2.jpg" alt="Portrait photograph">
+        </div>
+    </div>
+
+
+    <!-- EVENTS GALLERY -->
+
+    <div class="gallery" id="events">
+        <h3>Event Photography</h3>
+
+        <div class="gallery-grid">
+            <img src="images/event-1.jpg" alt="Event photograph">
+            <img src="images/event-2.jpg" alt="Event photograph">
+        </div>
+    </div>
+
+
+    <!-- PRODUCTS GALLERY -->
+
+    <div class="gallery" id="products">
+        <h3>Product Photography</h3>
+
+        <div class="gallery-grid">
+            <img src="images/product-1.jpg" alt="Product photograph">
+            <img src="images/product-2.jpg" alt="Product photograph">
+        </div>
+    </div>
+
+</section>
+
+
+<!-- IMAGE LIGHTBOX -->
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+
+    <button class="lightbox-close" id="lightboxClose"
+        aria-label="Close image">&times;</button>
+
+    <button class="lightbox-prev" id="lightboxPrev"
+        aria-label="Previous image">&#10094;</button>
+
+    <img src="" alt="Enlarged portfolio photograph" id="lightboxImage">
+
+    <button class="lightbox-next" id="lightboxNext"
+        aria-label="Next image">&#10095;</button>
+
+</div>
+
+<!-- SERVICES SECTION -->
+
+<section class="services" id="services">
+
+    <div class="services-heading">
+
+        <p class="section-label">WHAT WE OFFER</p>
+
+        <h2>Our Services</h2>
+
+        <p>
+            Thoughtful photography for every moment
+            and every story.
+        </p>
+
+    </div>
+
+
+    <div class="services-container">
+
+        <!-- WEDDING PHOTOGRAPHY -->
+
+        <div class="service-card">
+
+            <img src="images/services-wedding.jpg"
+                 alt="Wedding photography">
+
+            <div class="service-content">
+
+                <h3>Wedding Photography</h3>
+
+                <p>
+                    Capturing wedding ceremonies,
+                    candid moments and beautiful celebrations.
+                </p>
+
+                <h4>Starting at ₹25,000</h4>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRE-WEDDING PHOTOGRAPHY -->
+
+        <div class="service-card">
+
+            <img src="images/services-prewedding.jpg"
+                 alt="Pre-wedding photography">
+
+            <div class="service-content">
+
+                <h3>Pre-wedding Photography</h3>
+
+                <p>
+                    Beautiful couple portraits that
+                    tell your story before the wedding.
+                </p>
+
+                <h4>Starting at ₹12,000</h4>
+
+            </div>
+
+        </div>
+
+
+        <!-- PORTRAIT PHOTOGRAPHY -->
+
+        <div class="service-card">
+
+            <img src="images/services-portrait.jpg"
+                 alt="Portrait photography">
+
+            <div class="service-content">
+
+                <h3>Portrait Photography</h3>
+
+                <p>
+                    Individual, family and professional
+                    portraits that capture personality.
+                </p>
+
+                <h4>Starting at ₹3,000</h4>
+
+            </div>
+
+        </div>
+
+
+        <!-- EVENT PHOTOGRAPHY -->
+
+        <div class="service-card">
+
+            <img src="images/services-events.jpg"
+                 alt="Birthday and event photography">
+
+            <div class="service-content">
+
+                <h3>Birthdays & Events</h3>
+
+                <p>
+                    Preserving the special moments
+                    of celebrations and gatherings.
+                </p>
+
+                <h4>Starting at ₹8,000</h4>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT PHOTOGRAPHY -->
+
+        <div class="service-card">
+
+            <img src="images/services-product.jpg"
+                 alt="Product photography">
+
+            <div class="service-content">
+
+                <h3>Product Photography</h3>
+
+                <p>
+                    Professional product images
+                    for brands and businesses.
+                </p>
+
+                <h4>Starting at ₹5,000</h4>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="services-button">
+
+        <a href="#packages">View Packages</a>
+
+    </div>
+
+</section>
+
+<!-- PACKAGES SECTION -->
+<section class="packages" id="packages">
+
+    <div class="section-heading">
+        <p class="section-subtitle">OUR PACKAGES</p>
+        <h2>Choose Your Experience</h2>
+        <p>Thoughtfully designed photography packages for your special moments.</p>
+    </div>
+
+    <div class="packages-container">
+
+        <!-- Essential Package -->
+        <div class="package-card">
+            <h3>Essential</h3>
+            <p class="package-description">Simple and beautiful memories.</p>
+            <h2>₹15,000</h2>
+
+            <ul>
+                <li>Up to 2 hours of photography</li>
+                <li>One photographer</li>
+                <li>50 edited photographs</li>
+                <li>Digital photo delivery</li>
+            </ul>
+
+            <a href="#contact" class="package-button">Enquire Now</a>
+        </div>
+
+        <!-- Premium Package -->
+        <div class="package-card featured-package">
+            <span class="package-label">POPULAR</span>
+            <h3>Premium</h3>
+            <p class="package-description">More moments, beautifully captured.</p>
+            <h2>₹30,000</h2>
+
+            <ul>
+                <li>Up to 5 hours of photography</li>
+                <li>Two photographers</li>
+                <li>150 edited photographs</li>
+                <li>Digital photo delivery</li>
+                <li>Online private gallery</li>
+            </ul>
+
+            <a href="#contact" class="package-button">Enquire Now</a>
+        </div>
+
+        <!-- Luxury Package -->
+        <div class="package-card">
+            <h3>Luxury</h3>
+            <p class="package-description">A complete storytelling experience.</p>
+            <h2>₹50,000</h2>
+
+            <ul>
+                <li>Full-day photography</li>
+                <li>Two photographers</li>
+                <li>300 edited photographs</li>
+                <li>Premium photo album</li>
+                <li>Online private gallery</li>
+            </ul>
+
+            <a href="#contact" class="package-button">Enquire Now</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section class="testimonials" id="testimonials">
+
+    <div class="section-heading">
+        <p class="section-subtitle">KIND WORDS</p>
+        <h2>What People Say</h2>
+        <p>A few examples of the experiences we aim to create.</p>
+    </div>
+
+    <div class="testimonials-container">
+
+        <div class="testimonial-card">
+            <div class="quote-mark">“</div>
+            <p>
+                The photographs captured every special moment
+                beautifully. We will treasure these memories forever.
+            </p>
+            <h3>Client - 01</h3>
+            <span>Wedding Photography</span>
+            <small>testimonial</small>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="quote-mark">“</div>
+            <p>
+                The entire experience was comfortable and professional.
+                The portraits turned out wonderful.
+            </p>
+            <h3>Client - 02</h3>
+            <span>Portrait Photography</span>
+            <small>testimonial</small>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="quote-mark">“</div>
+            <p>
+                The team paid attention to every detail and captured
+                our event in a natural and beautiful way.
+            </p>
+            <h3>Client - 03</h3>
+            <span>Event Photography</span>
+            <small>testimonial</small>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="images/photographer.jpg"
+                 alt="Photographer capturing a special moment">
+        </div>
+
+        <div class="about-content">
+
+            <p class="section-subtitle">ABOUT OUR STUDIO</p>
+
+            <h2>Behind Every Photograph Is a Story</h2>
+
+            <p>
+                Lumière Photography Studio is dedicated to capturing
+                weddings, portraits, events and products through
+                creative and thoughtful photography.
+            </p>
+
+            <p>
+                We believe the best photographs capture genuine
+                expressions, meaningful details and moments worth
+                remembering.
+            </p>
+
+            <p>
+                Our approach combines creativity, attention to detail
+                and a personal experience for every client.
+            </p>
+
+            <div class="about-highlights">
+                <div>
+                    <h3>01</h3>
+                    <p>Creative Storytelling</p>
+                </div>
+
+                <div>
+                    <h3>02</h3>
+                    <p>Attention to Detail</p>
+                </div>
+
+                <div>
+                    <h3>03</h3>
+                    <p>Personalised Photography</p>
+                </div>
+            </div>
+
+            <a href="#contact" class="about-button">Contact Us</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+
+    <div class="section-heading">
+        <p class="section-subtitle">GET IN TOUCH</p>
+        <h2>Let's Create Something Beautiful</h2>
+        <p>Have a project in mind? Send us an enquiry.</p>
+    </div>
+
+    <div class="contact-container">
+
+        <!-- CONTACT INFORMATION -->
+        <div class="contact-info">
+
+            <h3>Contact Information</h3>
+
+            <p>
+                We'd love to hear about your photography plans.
+                Get in touch with us.
+            </p>
+
+            <div class="contact-detail">
+                <h4>Email</h4>
+                <p>hello@lumierephotography.example</p>
+            </div>
+
+            <div class="contact-detail">
+                <h4>Location</h4>
+                <p>ABab Nagar, Karnataka, India</p>
+            </div>
+
+            <div class="contact-detail">
+                <h4>Instagram</h4>
+                <p>instagram.com/lumierephotography.example</p>
+            </div>
+
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div class="contact-form-container">
+
+            <h3>Send an Enquiry</h3>
+
+            <form name="contact"
+                  method="POST"
+                  data-netlify="true"
+                  netlify-honeypot="bot-field">
+
+                <input type="hidden" name="form-name" value="contact">
+
+                <p hidden>
+                    <label>
+                        Don't fill this out:
+                        <input name="bot-field">
+                    </label>
+                </p>
+
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           placeholder="Enter your name"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text"
+                           id="subject"
+                           name="subject"
+                           placeholder="What is your enquiry about?"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message"
+                              name="message"
+                              rows="5"
+                              placeholder="Write your message here..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit">
+                    Send Enquiry
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+    </main>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>Lumière</h2>
+            <p>Photography Studio</p>
+            <span>Capturing moments. Creating memories.</span>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#services">Services</a>
+            <a href="#packages">Packages</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Get in Touch</h3>
+            <p>ABab Nagar, Karnataka, INDIA</p>
+            <p>hello@lumierephotography.example</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Lumière Photography Studio. All rights reserved.</p>
+    </div>
+
+</footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
