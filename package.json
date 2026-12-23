@@ -1,0 +1,10 @@
+{
+  "name": "lumiere-photography",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

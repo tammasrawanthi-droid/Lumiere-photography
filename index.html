@@ -560,12 +560,9 @@
 
             <h3>Send an Enquiry</h3>
 
-            <form name="contact"
+            <form id="contactForm"
                   method="POST"
-                  data-netlify="true"
-                  netlify-honeypot="bot-field">
-
-                <input type="hidden" name="form-name" value="contact">
+                  action="/contact">
 
                 <p hidden>
                     <label>
@@ -613,6 +610,8 @@
                 <button type="submit" class="contact-submit">
                     Send Enquiry
                 </button>
+
+                <p class="form-status" id="formStatus" role="status"></p>
 
             </form>
 
