@@ -184,3 +184,38 @@ document.addEventListener("keydown", event => {
     }
 
 });
+
+
+// CONTACT FORM
+
+const contactForm = document.getElementById("contactForm");
+const formStatus = document.getElementById("formStatus");
+const submitButton = contactForm.querySelector(".contact-submit");
+
+contactForm.addEventListener("submit", async event => {
+
+    event.preventDefault();
+    submitButton.disabled = true;
+    formStatus.textContent = "Sending...";
+
+    try {
+        const response = await fetch("/contact", {
+            method: "POST",
+            body: new URLSearchParams(new FormData(contactForm))
+        });
+        const result = await response.json();
+
+        if (!response.ok) {
+            formStatus.textContent = result.error;
+            return;
+        }
+
+        contactForm.reset();
+        formStatus.textContent = "Thank you. Your enquiry has been sent.";
+    } catch {
+        formStatus.textContent = "Sorry, your enquiry could not be sent. Please try again later.";
+    } finally {
+        submitButton.disabled = false;
+    }
+
+});

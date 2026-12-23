@@ -1124,3 +1124,7 @@ body {
         padding: 50px 7% 20px;
     }
 }
+
+.form-status {
+    margin-top: 12px;
+}
