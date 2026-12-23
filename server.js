@@ -74,7 +74,7 @@ async function contact(req, res) {
             to: [CONTACT_TO_EMAIL],
             reply_to: data.email,
             subject: `Website enquiry: ${data.subject.replace(/\s+/g, " ")}`,
-            text: `Name: ${data.name}\nEmail: ${data.email}\n\n${data.message}`
+            text: `Name: ${data.name}\nEmail: ${data.email}\nEnquiry: ${data.subject}\n\nMessage:\n${data.message}`
         }),
         signal: AbortSignal.timeout(10000)
     });
